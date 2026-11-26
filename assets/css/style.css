@@ -695,6 +695,18 @@ img {
   text-transform: uppercase;
 }
 
+.brand-iso {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  margin-top: 0.2rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #16a34a;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 /* Desktop Navigation Menu */
 .desktop-nav {
   display: flex;
@@ -2843,6 +2855,11 @@ body.nav-open {
   text-transform: uppercase;
 }
 
+.footer-brand-iso {
+  font-size: 0.68rem;
+  color: #22c55e;
+}
+
 .footer-about-text {
   font-size: 0.9rem;
   line-height: 1.6;
@@ -3311,6 +3328,9 @@ body.nav-open {
   }
   .brand-sub {
     font-size: 0.55rem;
+  }
+  .brand-iso {
+    font-size: 0.52rem;
   }
   .hero-title {
     font-size: 1.85rem;

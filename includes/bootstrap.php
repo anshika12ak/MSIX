@@ -276,6 +276,7 @@ if (!function_exists('render_header')) {
                 <div class="brand-text">
                     <span class="brand-name"><?= h($site['short_company']) ?></span>
                     <span class="brand-sub">Engineering &amp; Design Solution</span>
+                    <span class="brand-iso">ISO 9001:2015 Certified</span>
                 </div>
             </a>
             <nav class="desktop-nav" aria-label="Primary Navigation">
@@ -374,6 +375,7 @@ if (!function_exists('render_footer')) {
                     <div class="footer-brand-text">
                         <span class="footer-brand-name"><?= h($site['short_company']) ?></span>
                         <span class="footer-brand-sub">Engineering &amp; Design Solution</span>
+                        <span class="brand-iso footer-brand-iso">ISO 9001:2015 Certified</span>
                     </div>
                 </a>
             </div>
